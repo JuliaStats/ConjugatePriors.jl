@@ -1,6 +1,6 @@
 name = "ConjugatePriors"
 uuid = "1624bea9-42b1-5fc1-afd3-e96f729c8d6c"
-version = "0.5.0"
+version = "0.5.1"
 
 [deps]
 Distributions = "31c24e10-a181-5473-b8eb-7969acd0382f"
@@ -14,7 +14,7 @@ StatsFuns = "4c63d2b9-4356-54db-8cca-17b64c39e42c"
 Distributions = "0.25"
 PDMats = "0.11"
 SpecialFunctions = "1.2, 2"
-StatsFuns = "0.9.15, 1"
+StatsFuns = "0.9.15, 1, 2"
 julia = "1.6"
 
 [extras]
